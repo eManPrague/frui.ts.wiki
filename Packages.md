@@ -1,0 +1,32 @@
+Frui.ts is not a platform like, e.g., Angular - it does not force you to do your work in one particular way. It is a set of tools and helpers you can use to simplify your job. It comprises of several packages that you can use **separately**.
+
+**View models**
+
+- [Screens](https://github.com/eManPrague/frui.ts/tree/develop/packages/screens/README.md) - components for application structure, navigation, etc. For example, `ScreenBase`, `ConductorSingleChild`, `Busywatcher`, `Router`.
+- [Data Screens](https://github.com/eManPrague/frui.ts/tree/develop/packages/datascreens/README.md) - base classes for data-focused applications. For example, `FilteredListViewModel`, `DetailViewModel`.
+
+**Views**
+
+- [Views](https://github.com/eManPrague/frui.ts/tree/develop/packages/views/README.md) - components for binding UI to ViewModels. For example, `BindingComponent`, `View`.
+- [Data](https://github.com/eManPrague/frui.ts/tree/develop/packages/data/README.md) - helper functions for rendering data. For example, `IPagingFilter`, `pageChangedHandler`.
+- [Data Views](https://github.com/eManPrague/frui.ts/tree/develop/packages/dataviews/README.md) - higher-order components for displaying data. For example, `DataTable`, `DataRepeater`.
+
+**Data**
+
+- [API client](https://github.com/eManPrague/frui.ts/tree/develop/packages/apiclient/README.md) - abstraction over network calls and fluent request builder. For example, `FetchApiConnector`, `RestRequestBuilder`.
+
+**Validation**
+
+- [Validation](https://github.com/eManPrague/frui.ts/tree/develop/packages/validation/README.md) - standalone solution for MobX-based entity validation.
+- [Dirty checking](https://github.com/eManPrague/frui.ts/tree/develop/packages/dirtycheck/README.md) - standalone solution for MobX-based dirty check flags.
+
+**Helpers**
+
+- [CRA template](https://github.com/eManPrague/frui.ts/tree/develop/packages/cra-template/README.md) - Create React App template
+- [Generator](https://github.com/eManPrague/frui.ts/tree/develop/packages/generator/README.md) - code generator for saving time in typical scenarios.
+- [Helpers](https://github.com/eManPrague/frui.ts/tree/develop/packages/helpers/README.md) - shared helper functions used on various places in Frui.ts. For example, `@bound`, `createMap`, `nameof`.
+
+**UI components**
+
+- [Bootstrap](https://github.com/eManPrague/frui.ts/tree/develop/packages/bootstrap/README.md) - UI components suporting two-way binding based on [React Bootstrap](https://react-bootstrap.github.io/), For example, `Input`, `Select`, `Check`, `ValidationControlBase`.
+- [HTML controls](https://github.com/eManPrague/frui.ts/tree/develop/packages/htmlcontrols/README.md) - UI components suporting two-way binding based on plain HTML controls. For example, `Textbox`, `Checkbox`.
