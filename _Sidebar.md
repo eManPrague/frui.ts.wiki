@@ -1,5 +1,5 @@
 
-- [Guidelines](https://github.com/eManPrague/frui.ts/blob/develop/GUIDELINES.md)
+- [Guidelines](./Guidelines)
 - [Troubleshooting](https://github.com/eManPrague/frui.ts/blob/develop/TROUBLE.md)
 - [API client](https://github.com/eManPrague/frui.ts/blob/develop/packages/apiclient/README.md)
 - [CRA template](https://github.com/eManPrague/frui.ts/blob/develop/packages/cra-template/README.md)
