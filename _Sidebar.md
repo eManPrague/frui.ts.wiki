@@ -1,5 +1,5 @@
 
-- [HowTo](./Howto)
+- [How To](./How-to)
 - [Troubleshooting](./Troubleshooting)
 - [API client](./Apiclient)
 - [CRA template](https://github.com/eManPrague/frui.ts/blob/develop/packages/cra-template/README.md)
