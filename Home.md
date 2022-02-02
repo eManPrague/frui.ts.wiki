@@ -104,41 +104,6 @@ The View part of MVVM should work only as a projection of data presented by the 
 
 Frui.ts is **UI framework agnostic** - you can use it with any UI framework (such as [React Bootstrap](https://react-bootstrap.github.io/) or [Material UI](https://material-ui.com/)) that supports React. It is also independent of backend or API structure. However, it brings some build-in support for REST API and Bootstrap.
 
-# Modules
-
-Frui.ts is not a platform like, e.g., Angular - it does not force you to do your work in one particular way. It is a set of tools and helpers you can use to simplify your job. It comprises of several modules that you can use **separately**.
-
-**View models**
-
-- [Screens](packages/screens/README.md) - components for application structure, navigation, etc. For example, `ScreenBase`, `ConductorSingleChild`, `Busywatcher`, `Router`.
-- [Data Screens](packages/datascreens/README.md) - base classes for data-focused applications. For example, `FilteredListViewModel`, `DetailViewModel`.
-
-**Views**
-
-- [Views](packages/views/README.md) - components for binding UI to ViewModels. For example, `BindingComponent`, `View`.
-- [Data](packages/data/README.md) - helper functions for rendering data. For example, `IPagingFilter`, `pageChangedHandler`.
-- [Data Views](packages/dataviews/README.md) - higher-order components for displaying data. For example, `DataTable`, `DataRepeater`.
-
-**Data**
-
-- [API client](packages/apiclient/README.md) - abstraction over network calls and fluent request builder. For example, `FetchApiConnector`, `RestRequestBuilder`.
-
-**Validation**
-
-- [Validation](packages/validation/README.md) - standalone solution for MobX-based entity validation.
-- [Dirty checking](packages/dirtycheck/README.md) - standalone solution for MobX-based dirty check flags.
-
-**Helpers**
-
-- [CRA template](packages/cra-template/README.md) - Create React App template
-- [Generator](packages/generator/README.md) - code generator for saving time in typical scenarios.
-- [Helpers](packages/helpers/README.md) - shared helper functions used on various places in Frui.ts. For example, `@bound`, `createMap`, `nameof`.
-
-**UI components**
-
-- [Bootstrap](packages/bootstrap/README.md) - UI components suporting two-way binding based on [React Bootstrap](https://react-bootstrap.github.io/), For example, `Input`, `Select`, `Check`, `ValidationControlBase`.
-- [HTML controls](packages/htmlcontrols/README.md) - UI components suporting two-way binding based on plain HTML controls. For example, `Textbox`, `Checkbox`.
-
 ## Examples
 
 - [Simple TODO list](examples/simpletodolist/README.md)
