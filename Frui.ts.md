@@ -62,7 +62,7 @@ class CustomerViewModel {
 
 ```tsx
 const customerView: ViewComponent<CustomerViewModel> = observer(({ vm }) => (
-  <form>
+  <form onSubmit={preventDefault(vm.submit)}>
     {/* Note the two-way binding here, autocomplete works for 'target' and 'property' properties */}
     <Input target={vm.customer} property="firstName" label="First name" />
     <Input target={vm.customer} property="lastName" label="Last name" />
@@ -77,7 +77,7 @@ const customerView: ViewComponent<CustomerViewModel> = observer(({ vm }) => (
     />
 
     {/* The button will be enabled/disabled as the input values change */}
-    <Button onClick={vm.save} disabled={!vm.canSave}>
+    <Button type="submit" disabled={!vm.canSave}>
       Save
     </Button>
   </form>
