@@ -51,6 +51,9 @@ We can display proper views for the currently active child of the `RootViewModel
 </main>
 ```
 
+## Views register
+To easily creation of View registry you can use [generator](Generator#views-registration). Which creates `index.ts` file with all Views component used with `registerView` function.
+
 # BindingComponent
 
 The core component for 2-way binding is `BindingComponent`, a wrapper around any visual component.
