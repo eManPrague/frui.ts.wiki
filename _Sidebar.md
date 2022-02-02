@@ -24,7 +24,7 @@
   - [UrlNavigationAdapter](./ViewModels-&-Screens#urlnavigationadapter)
   - [View models](./ViewModels-&-Screens#screens)
 - [Validation](./Validation)
-  - [AutomaticEntityValidator]./Validation#automaticentityvalidator)
+  - [AutomaticEntityValidator](./Validation#automaticentityvalidator)
   - [ManualEntityValidator](./Validation#manualentityvalidator)
 - [Views](./Views)
   - [BindingComponent](./Views#bindingcomponent)
