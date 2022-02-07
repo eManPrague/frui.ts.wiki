@@ -1,6 +1,7 @@
 - [Home](./)
 - [How To](./How-to)
   - [Dependency injection](./Dependency-injection)
+  - [Make a form](./Form-basics)
 - [Troubleshooting](./Troubleshooting)
 - [Migration guide](./Migration-guide)
 - [API client](./Apiclient)
