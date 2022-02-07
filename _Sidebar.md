@@ -1,5 +1,6 @@
 - [Home](./)
 - [How To](./How-to)
+  - [Dependency injection](./Dependency-injection)
 - [Troubleshooting](./Troubleshooting)
 - [API client](./Apiclient)
 - [CRA template](https://github.com/eManPrague/frui.ts/blob/develop/packages/cra-template/README.md)
