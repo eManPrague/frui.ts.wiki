@@ -4,7 +4,7 @@ Written code is almost dependation free, because we´re using [Generator](./Gene
 
 
 ## Common usage
-In Frui.ts is usefull to automatically creates ViewModels, Services and Repositories instances, and provide them to other ViewModels.
+In Frui.ts is usefull to automatically creates ViewModels, Services and Repositories instances, and provide them to each other.
 
 ### Example
 Inside ExampleScreen you depends on `ExampleRepository` which you need to get data from server.
@@ -20,10 +20,10 @@ class ExampleScreen extends ScreenBase {
 }
 ````
 
-You just wrote the constructor and specify type of repository which you depends on.
+You just wrote the constructor and specify type of object which you depends on.
 
-To use repositories or services inside your code you just have run [inversify generetor](Generator.md) after contracutor updation to update Inversify declaration files. Thats all. 
-Inversify do a rest. 
+To make this code works **you just have to run [inversify generator](Generator.md) every time you made changes inside constructor** to update Inversify declaration files.
+Thats all. Inversify do a rest for you. 
 
 
 ## Factory pattern
