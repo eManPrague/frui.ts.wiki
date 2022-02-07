@@ -1,5 +1,5 @@
 # Form basics
-Frui.ts provides multiple packages which together makes progress of form creation and validation easier for you. 
+Frui.ts provides multiple packages which together makes process of form creation and validation easier for you. 
 
 Let´s start with introducing main concepts.
 
