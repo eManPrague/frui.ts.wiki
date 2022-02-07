@@ -1,6 +1,6 @@
 # Dependency injection
 Dependency injection is [common programming pattern](https://en.wikipedia.org/wiki/Dependency_injection) known from server applications. In Frui.ts we rely on the [Inversify](https://inversify.io/) library. 
-Written code is almost dependation free, because we´re using [Generator](./Generator.md) which generates all declaration outside application code, inisde `DI registry`.
+Written code is almost dependation free, because we´re using [Generator](./Generator#inversify-configuration) which generates all declaration outside application code, inisde `DI registry`.
 
 
 ## Common usage
