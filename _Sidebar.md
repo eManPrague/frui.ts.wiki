@@ -1,4 +1,4 @@
-
+- [Home](./)
 - [How To](./How-to)
 - [Troubleshooting](./Troubleshooting)
 - [API client](./Apiclient)
