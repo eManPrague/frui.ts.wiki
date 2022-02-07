@@ -5,7 +5,7 @@ Let´s start with introducing main concepts.
 
 
 ## Model
-If you came from another FE framework or library, you're probably starting to create forms from View. In Frui.ts we are typically working for the opposite from data layer to presentation. 
+If you came from another FE framework or library, you're probably starting to create forms from View. In Frui.ts we are typically working from the opposite site.
 
 We firstly define data structure where we want to store data.
 
