@@ -2,6 +2,7 @@
 - [How To](./How-to)
   - [Dependency injection](./Dependency-injection)
 - [Troubleshooting](./Troubleshooting)
+- [Migration guide](./Migration-guide)
 - [API client](./Apiclient)
 - [CRA template](https://github.com/eManPrague/frui.ts/blob/develop/packages/cra-template/README.md)
 - [Data](https://github.com/eManPrague/frui.ts/blob/develop/packages/data/README.md)
