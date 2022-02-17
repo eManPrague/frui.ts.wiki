@@ -197,6 +197,7 @@ export interface IConfig {
   validations?: Record<string, ValidationConfig>;
   validation?: boolean;
   conversion?: boolean;
+  repositoriesPath?: string;  // set to empty path to prevent repositories generation
 }
 
 // helper types
