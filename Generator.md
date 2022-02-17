@@ -183,8 +183,6 @@ Options:
   -p, --project <fileName>     TS project file (default: "./tsconfig.json")
   -c, --config <fileName>      Custom configuration file
   -o, --output <relativePath>  Output folder path (default: "src/entities")
-  --no-validation              Do not generate validation rules
-  --no-conversion              Do not generate conversion function
   -h, --help                   display help for command
 ```
 
@@ -197,6 +195,8 @@ export interface IConfig {
   enums?: "enum" | "string";
   dates?: "native" | "date-fns";
   validations?: Record<string, ValidationConfig>;
+  validation?: boolean;
+  conversion?: boolean;
 }
 
 // helper types
