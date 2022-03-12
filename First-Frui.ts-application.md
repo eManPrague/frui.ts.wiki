@@ -18,7 +18,7 @@ http://localhost:3000
 ```
 
 
-## Content of project
+## Project structure
 ```bash
 ├── src                   <-   directory with source files
 │   ├── assets            <-   static assets, like icons, images, styles
@@ -34,8 +34,23 @@ http://localhost:3000
 ├── package.json 
 └── README.md
 ```
+## Meaning of parts
 
-## Think with ViewModels first
+### Repositories
+In Frui.ts applications we use to Repository pattern. The idea with this pattern is to have a generic abstract way to work with data layer without being bother to specific API.
+
+Repository for Frontend application is typically represented as set of API calls which are common for specific domain. The domain could be single entity or business case.
+
+Repository has data connector which ensures connection to specific API or other data sources like local storage etc.
+
+If you are familiar with REST API. You can use ours package [`@frui.ts/apiclient`](./ApiClient) which helps us with abstraction for REST API calls.
+
+### Services
+The idea of services is separete the responsibilities into small pieces, where every has only one task to do. In Frui.ts we represented thems as classes instancied as [singletons](https://en.wikipedia.org/wiki/Singleton_pattern). We then use these pieces inside ViewModels to share common logic.
+
+In this example you can see InitializationService whichs only responsibility is to startup of application. Another example could be Authentication service which deal with user login, or EnumerationService to be responsible to work with system enums.
+
+### ViewModels
 Since the Frui.ts applications should be ViewModel-driven, we need to properly design the application structure within VMs.
 You need to change your thinking about application structure from View first approach to ViewModels first.
 
@@ -46,11 +61,8 @@ In Frui.ts we do it similar, but different. App structure is created by special 
 Screens you can find out inside [`@frui.ts/screens`](./ViewModels-&-Screens) package. This package provides you four basics parents for your own Screens.
 From this four parents you can create every app structure which you could imagine. 
 
-## Repositories
-In Frui.ts applications we use to Repository pattern. The idea with this pattern is to have a generic abstract way to work with data layer without being bother to specific API.
+### Views
+Finally the most known part of frontend applications. Views layer in Frui.ts is represented by React functional components. The only think which makes difference between basic React component and View component is the connection with ViewModel.
+This connection is created by `registerView` function which comes from [`@frui.ts/views`](./Views) package. You can specify which View belongs to which ViewModel. 
+Please remember that most ViewModels have only one view, but this is not the rule. Every ViewModel could have any number of Views and from the opposite, every View could have any number of ViewModels which has same interfaces.
 
-Repository for Frontend application is typically represented as set of API calls which are common for specific domain. The domain could be single entity or business case.
-
-Repository has data connector which ensures connection to specific API or other data sources like local storage etc.
-
-If you are familiar with REST API. You can use ours package [`@frui.ts/apiclient`](./ApiClient) which helps us with abstraction for REST API calls.
