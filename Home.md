@@ -2,6 +2,14 @@
 
 Frui.ts is a frontend framework using [MVVM](https://en.wikipedia.org/wiki/Model-view-viewmodel) design pattern for clean separation of concerns and long-term maintainability.
 
+Frui.ts is family of indenpendent packages witch toghether creates full MVVM framework. Packages could could be also used alone, or some parts could be replaced by another package of your choise.
+ 
+ 
+<div style="text-align:center">
+<img src="https://i.ibb.co/PGQH0nd/Friu-ts-packages-structure.png" alt="Friu-ts-packages-structure" border="0">
+</div>
+
+
 It allows **ViewModel-first** approach, which enables automated testing of complex workflows on the ViewModel level with no need to simulate actual user interaction with the UI.
 
 This framework is designed to support both small and large applications with SOLID codebase. It is built on top of the [React](https://reactjs.org/) library, using [MobX](https://mobx.js.org/) and written in the modern TypeScript language.
