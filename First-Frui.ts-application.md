@@ -20,12 +20,12 @@ http://localhost:3000
 
 ## Content of project
 ```bash
-├── src
-│   ├── assets
-│   └── repositories
-│   └── services
-│   └── viewModels
-│   └── views
+├── src                   <-   directory with source files
+│   ├── assets            <-   static assets, like icons, images, styles
+│   └── repositories      <-   repositories classes -> layer for API calls
+│   └── services          <-   singleton classes -> common logic for application as authorization and authentication
+│   └── viewModels        <-   viewModels classes for app strcture and business logic
+│   └── views             <-   react components creating app visual for users 
 ├── public
 │   ├── index.html
 │   ├── manifest.json
@@ -35,3 +35,13 @@ http://localhost:3000
 └── README.md
 ```
 
+## Think with ViewModels first
+Since the Frui.ts applications should be ViewModel-driven, we need to properly design the application structure within VMs.
+You need to change your thinking about application structure from View first approach to ViewModels first.
+
+You were probably used to start create app structure with React components. For example if you used `React router` library you create app structure by immersing the `Route` components into each other.
+
+In Frui.ts we do it similar, but different. App structure is created by special type of ViewModels which we called `Screens`.
+
+Screens you can find out inside [`@frui.ts/screens`](./ViewModels-&-Screens) package. This package provides you four basics parents for your own Screens.
+From this four parents you can create every app structure which you could imagine. 
