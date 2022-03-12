@@ -2,7 +2,7 @@
 
 Frui.ts is a frontend framework using [MVVM](https://en.wikipedia.org/wiki/Model-view-viewmodel) design pattern for clean separation of concerns and long-term maintainability.
 
-Frui.ts is family of indenpendent packages witch toghether creates full MVVM framework. Packages could be also used alone, or some parts could be replaced by another library of your choise.
+Frui.ts is family of indenpendent [packages](./Packages) witch toghether creates full MVVM framework. Packages could be also used alone, or some parts could be replaced by another library of your choise.
  
  
 <div align="center">
