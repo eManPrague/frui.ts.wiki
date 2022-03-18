@@ -1,6 +1,7 @@
 - [Home](./)
 - [How To](./How-to)
   - [First Frui.ts application](./first-frui.ts-application)
+  - [Create app structure](./Create-app-structure)
   - [Make a form](./Form-basics)
   - [Dependency injection](./Dependency-injection)
 - [Troubleshooting](./Troubleshooting)
