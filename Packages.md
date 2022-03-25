@@ -1,7 +1,7 @@
-Frui.ts is a set of tools and helpers you can use to simplify your job. It consist of several packages that you can use **separately**. Togheter they creates MVVM framework for build frontend web applications with no pain. 
-
+Frui.ts is a set of tools and helpers you can use to simplify your job. It consist of several packages that you can use **separately**. Togheter they creates MVVM framework for build frontend web applications with no pain.
 
 ## View models
+
 The working or business logic layer. In this point is no matter what you use for render. We recommend to use React, but door are open to use other frameworks like Vue.
 
 - [Screens](https://github.com/eManPrague/frui.ts/tree/develop/packages/screens/README.md) - components for application structure, navigation, etc. For example, `ScreenBase`, `ConductorSingleChild`, `Busywatcher`, `Router`.
@@ -10,7 +10,7 @@ The working or business logic layer. In this point is no matter what you use for
 ## Views
 
 - [Views](https://github.com/eManPrague/frui.ts/tree/develop/packages/views/README.md) - components for binding UI to ViewModels. For example, `BindingComponent`, `View`.
-- [Data](https://github.com/eManPrague/frui.ts/tree/develop/packages/data/README.md) - helper functions for rendering data. For example, `IPagingFilter`, `pageChangedHandler`.
+- [Data](https://github.com/eManPrague/frui.ts/tree/develop/packages/data/README.md) - helper functions for rendering sorted and filtered data. For example, `IPagingFilter`, `pageChangedHandler`, `setSort`.
 - [Data Views](https://github.com/eManPrague/frui.ts/tree/develop/packages/dataviews/README.md) - higher-order components for displaying data. For example, `DataTable`, `DataRepeater`.
 
 ## Data

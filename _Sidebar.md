@@ -1,15 +1,29 @@
-- [Home](./)
+# General
+
+- [Introduction](./)
+  - [Motivation](./Our-motivation)
+  - [Technical overview](./Technical-overview)
+  - [Business overview](./Business-overview)
+- [Packages](./Packages)
+- [Migration guide](./Migration-guide)
+- [Troubleshooting](./Troubleshooting)
 - [How To](./How-to)
-  - [First Frui.ts application](./first-frui.ts-application)
-  - [Create app structure](./Create-app-structure)
   - [Make a form](./Form-basics)
   - [Dependency injection](./Dependency-injection)
-- [Troubleshooting](./Troubleshooting)
-- [Migration guide](./Migration-guide)
-- [Packages](./Packages)
-- [API client](./Apiclient)
+
+# Version 1.x
+
+- [API client](./ApiClient-v1)
+- [Examples](./Examples-v1)
+
+# Version 0.x
+
+- [API client](./ApiClient-v0)
+- [How To](./How-to)
+  - [First Frui.ts application](./First-Frui.ts-application-v0)
+  - [Create app structure](./Create-app-structure-v0)
 - [CRA template](https://github.com/eManPrague/frui.ts/blob/develop/packages/cra-template/README.md)
-- [Data](https://github.com/eManPrague/frui.ts/blob/develop/packages/data/README.md)
+- [Data](../blob/develop/packages/data/README.md)
 - [Data Screens](./Datascreens)
   - [DetailViewModel](./Datascreens#detailviewmodel)
   - [ListViewModel](./Datascreens#listviewmodel)

@@ -19,12 +19,11 @@ Check that you have a `<View>` control that should actually display the child. T
 
 Make sure that you have regenerated the DI-related code (`yarn generate`).
 
-## Weird build error: /@types/react/index.d.ts:3140:13 - error TS2717: Subsequent property declarations must have the same type.  Property 'view' must be of type 'SVGProps<SVGViewElement>', but here has type 'SVGProps<SVGViewElement>'...
+## Weird build error: /@types/react/index.d.ts:3140:13 - error TS2717: Subsequent property declarations must have the same type. Property 'view' must be of type 'SVGProps<SVGViewElement>', but here has type 'SVGProps<SVGViewElement>'...
 
- - There is probably a mismatch between versions of `@types` packages (`@types/react` in the example).
- - If there is a `node_modules` folder up in the folders hierarchy, make sure that the same version of the respective package is installed in all parent node_modules.
- - Check `yarn.lock` for multiple versions of the package (look for `@types/react@` text). You will need to unify the referenced versions either manually, or you can try `npx yarn-deduplicate yarn.lock`
-
+- There is probably a mismatch between versions of `@types` packages (`@types/react` in the example).
+- If there is a `node_modules` folder up in the folders hierarchy, make sure that the same version of the respective package is installed in all parent node_modules.
+- Check `yarn.lock` for multiple versions of the package (look for `@types/react@` text). You will need to unify the referenced versions either manually, or you can try `npx yarn-deduplicate yarn.lock`
 
 ## Runtime Warning: Cannot update a component (`Observer`) while rendering a different component (`Observer`)...otherProps
 
